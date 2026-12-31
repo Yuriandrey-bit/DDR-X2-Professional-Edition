@@ -2,13 +2,13 @@
 
 An unofficial mod for the US PS2 version of **Dance Dance Revolution X2** (SLUS-21917).
 
-This is more than a song pack: the game's judgments, scoring, grades, Extra Stage and missions were all reworked.
+It keeps the original song list and reworks how the game plays: judgments, scoring, grades, Extra Stage and missions. Only two songs were added, **PARANOiA Revolution** and **Mcroll'd**.
 
-![Song wheel](docs/song-wheel.jpg)
+![PARANOiA Revolution gameplay](docs/gameplay.jpg)
 
 ## Download
 
-Get `DDR_X2_Professional_Edition.xdelta` from the [Releases page](../../releases).
+Get `DDR_X2_Professional_Edition_Original_Songs.xdelta` from the [Releases page](../../releases).
 
 It is a patch, not the game. You need your own copy of Dance Dance Revolution X2 (USA) to use it.
 
@@ -21,7 +21,7 @@ It is a patch, not the game. You need your own copy of Dance Dance Revolution X2
 With the xdelta3 command line:
 
 ```
-xdelta3 -d -s "original.iso" DDR_X2_Professional_Edition.xdelta "DDR X2 Professional Edition.iso"
+xdelta3 -d -B 67108864 -s "original.iso" DDR_X2_Professional_Edition_Original_Songs.xdelta "DDR X2 Professional Edition.iso"
 ```
 
 The patch only works on this exact dump:
@@ -29,26 +29,24 @@ The patch only works on this exact dump:
 | File | Size | MD5 |
 |---|---|---|
 | Original ISO (USA) | 1,267,892,224 bytes | `c0c83b2bfb0b3ec4dd69704166a8b524` |
-| Patched ISO | 1,569,726,464 bytes | `ed9657327dd4da0266bbb57a4fd38c11` |
+| Patched ISO | 1,349,464,064 bytes | `aa4784e5432d476f88fc5db461fba468` |
 
-Patch file SHA-256: `55f3fa60b7730ead98cbbf15068b38a1a21342d0df5888739279ca957ad7e48c`
+Patch file SHA-256: `af30450a64f85da5c3067147b0848627ab763d14116a993cc005b7fb1e758199`
 
 ## What's new
 
-* **33 new songs:** 32 originals stay, for a total of 65
 * **Two new judgments:** FLAWLESS and WICKED, in every mode
 * **New grades:** from F all the way up to SSS, plus FAILED
 * **New scoring and Full Combo types.** GOOD no longer breaks your combo
-* **Extra charts** for some of the original songs
-* **Charts up to level 22,** with a recolored difficulty meter: yellow up to 10, orange up to 20, red from 21
-* **Color-coded song wheel:** licensed (yellow), regular (white), semi-boss (orange), boss (red) and Super Boss
-* **Songs unlock by group,** ending with the Super Bosses
-* **Reworked Extra Stage,** now with a third extra stage
-* **Revised Dice Master missions,** ending in a boss-only FINAL CHALLENGE
+* **Two new boss songs:** PARANOiA Revolution and Mcroll'd, for a total of 62 songs
+* **New charts** for nine of the original songs
+* **Recolored difficulty meter:** yellow up to 10, orange from 11 to 20
+* **Color-coded song wheel:** licensed (yellow), regular (white), semi-boss (orange) and boss (red)
+* **Songs unlock by group,** with Mcroll'd as the last one
+* **Extra Stage** now includes Mcroll'd
+* **Revised Dice Master missions,** ending in a FINAL CHALLENGE made of boss and semi-boss songs
 
 ## Judgments
-
-![FLAWLESS judgment](docs/flawless.jpg)
 
 FLAWLESS is tighter than MARVELOUS. WICKED sits between PERFECT and GREAT.
 
@@ -69,7 +67,7 @@ The maximum score is 1,000,000, split evenly across all steps and freezes.
 
 ## Grades
 
-![Results screen](docs/results-sss.jpg)
+![Results screen](docs/results.jpg)
 
 *Screenshot taken with autoplay.*
 
@@ -93,74 +91,47 @@ The maximum score is 1,000,000, split evenly across all steps and freezes.
 
 Levels are for Single: Basic / Difficult / Expert / Challenge.
 
-### Licensed
-
 | Song | Artist | Levels |
 |:-|:-|:-:|
-| Andy's Neighborhood | Andy Blythe & Marten Joustra | 5 / 9 / 11 / 16 |
-| Churrasquinho | Menos é Mais | 3 / 6 / 12 / - |
-| Cities On Flame with Rock & Roll | Blue Öyster Cult | 5 / 7 / 14 / 17 |
-| Cliffs Of Dover | Eric Johnson | 6 / 10 / 14 / 17 |
-| DOMINO DANCING | Pet Shop Boys | 3 / 5 / 7 / 14 |
-| Jessica | The Allman Brothers Band | 5 / 9 / 15 / 17 |
-| Summer Madness | Kool & the Gang | 5 / 6 / 12 / 14 |
-| The Drift Of Air Ver. 2 | Isamu Ohira | 5 / 10 / 13 / 18 |
-
-### Regular
-
-| Song | Artist | Levels |
-|:-|:-|:-:|
-| Brazilian Guitar Freaks | Super Jam | 5 / 8 / 11 / 15 |
-| Charge | Gex | 5 / 9 / 14 / 17 |
-| COTTON-EYE JOE | REDNEX | 3 / 5 / 7 / 15 |
-| DON'T CLOCK ME | POPULA DEMAND feat. THE GET FRESH GIRLS | 2 / 4 / 6 / 13 |
-| GET UP'N MOVE | S & K | 3 / 5 / 7 / 15 |
-| Konoko no nanatsu no oiwaini | Asaki | 7 / 10 / 14 / - |
-| Let It Drift | The1FS | 5 / 8 / 13 / 15 |
-| LOVE IS THE POWER -Re:born- | NM | 6 / 7 / 10 / 16 |
-| MAKE A JAM! | U1 | 5 / 7 / 9 / 15 |
-| PUT YOUR FAITH IN ME (DA's Twinkly Disco Remix) | UZI-LAY | 5 / 8 / 13 / - |
-| Requiem | Juno | 5 / 8 / 12 / - |
-| SAINT GOES MARCHING (REMIX) | THE SAINT | 6 / 8 / 12 / 16 |
-| Trim | kobo | 6 / 10 / 16 / - |
-| TUBTHUMPING | CHUMBAWAMBA | 4 / 7 / 10 / 13 |
-| Zodiac | Banzai | 3 / 7 / 10 / 14 |
-
-### Semi-boss
-
-| Song | Artist | Levels |
-|:-|:-|:-:|
-| Aleph-0 | LeaF & Optie | 9 / 11 / 14 / 17 |
-| Concertino in Blue | Hirofumi Sasaki | 7 / 14 / 17 / 17 |
-| Healing Vision (Angelic mix) | 2MB | 4 / 8 / 13 / 15 |
-| PARANOiA (kskst mix) | 180 | 9 / 13 / 17 / - |
-| Universal Mind | Liquid Tension Experiment | 5 / 8 / 12 / 17 |
-
-### Boss
-
-| Song | Artist | Levels |
-|:-|:-|:-:|
-| ENDYMION | fallen shepherd ft. RabbiTon Strings | 13 / 16 / 18 / 19 |
-| Mcroll'd | Ronald McDonald | 9 / 13 / 17 / 20 |
 | PARANOiA Revolution | CLIMAX of MAXX 360 | 10 / 14 / 18 / 19 |
+| Mcroll'd | Ronald McDonald | 9 / 13 / 17 / 20 |
 
-### Super Boss
+## New charts for original songs
 
-| Song | Artist | Levels |
-|:-|:-|:-:|
-| Involuntary Suicide | Putrid Pile | 8 / 13 / 17 / 21 |
-| Trip To | Warmen | 9 / 14 / 18 / 22 |
+| Song | Chart (Single) |
+|:-|:-|
+| Dance Dance Revolution | Challenge 16 |
+| DEAD END ("GROOVE RADAR" Special) | Beginner 3, Basic 6, Difficult 10, Expert 15 |
+| Dream On Dreamer | Challenge 12 |
+| ICE ICE BABY | Challenge 13 |
+| La Camisa Negra | Challenge 15 |
+| Let the beat hit em! (CLASSIC R&B STYLE) | Challenge 14 |
+| Ubertreffen | Challenge 18 |
+| What Will Come of Me | Challenge 16 |
+| You Got It (The Right Stuff) | Challenge 10 |
+
+## Boss and semi-boss songs
+
+* **Boss:** DEAD END, Mcroll'd, PARANOiA Revolution, Pluto The First
+* **Semi-boss:** Dance Dance Revolution, KIMONO PRINCESS, La Señorita Virtual, roppongi EVOLVED, Ubertreffen, What Will Come of Me
 
 ## FINAL CHALLENGE
 
-The last Dice Master mission is a run of boss songs on Challenge, with 10 lives per song and Trip To at the end.
+The last Dice Master mission is a run of seven songs on Challenge, in this order:
+
+1. Dance Dance Revolution
+2. What Will Come of Me
+3. Ubertreffen
+4. DEAD END
+5. Pluto The First
+6. PARANOiA Revolution
+7. Mcroll'd
 
 ![FINAL CHALLENGE on the Dice Master map](docs/final-challenge-map.jpg)
 
-![FINAL CHALLENGE gameplay](docs/final-challenge.jpg)
-
 ## Notes
 
-* Tested on PCSX2 (PC) and ARMSX2 (Android). Not tested on a real PS2 yet.
-* Some charts come from the StepMania community and Guitar Hero. Thanks to all the original charters.
+* Tested on PCSX2 (PC). Not tested on a real PS2 yet.
+* "Do You Know (The Ping Pong Song)" plays without its background video.
+* Some charts come from the StepMania community. Thanks to all the original charters.
 * This is a free fan project, not affiliated with Konami or Sony.
