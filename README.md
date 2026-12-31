@@ -2,15 +2,20 @@
 
 An unofficial mod for the US PS2 version of **Dance Dance Revolution X2** (SLUS-21917).
 
-It keeps the original song list and reworks how the game plays: judgments, scoring, grades, Extra Stage and missions. Only two songs were added, **PARANOiA Revolution** and **Mcroll'd**.
+It reworks how the game plays: judgments, scoring, grades, Extra Stage and missions. It comes in two versions, so you can pick the song list you want.
 
 ![PARANOiA Revolution gameplay](docs/gameplay.jpg)
 
 ## Download
 
-Get `DDR_X2_Professional_Edition_Original_Songs.xdelta` from the [Releases page](../../releases).
+Both patches are on the [Releases page](../../releases). Pick one:
 
-It is a patch, not the game. You need your own copy of Dance Dance Revolution X2 (USA) to use it.
+| Version | Songs | File |
+|:-|:-|:-|
+| **Original Songs** | All the original songs, plus PARANOiA Revolution and Mcroll'd (62 total) | `DDR_X2_Professional_Edition_Original_Songs.xdelta` (67 MB) |
+| **Full** | 32 original songs plus 33 new ones (65 total). [See the full song list](FULL_VERSION.md) | `DDR_X2_Professional_Edition.xdelta` (434 MB) |
+
+These are patches, not the game. You need your own copy of Dance Dance Revolution X2 (USA) to use it.
 
 ## How to install
 
@@ -18,33 +23,38 @@ It is a patch, not the game. You need your own copy of Dance Dance Revolution X2
 2. Pick your original ISO as the source file and the `.xdelta` as the patch.
 3. Apply it to a new file and open the result in your emulator.
 
-With the xdelta3 command line:
+Always start from the clean original ISO. Do not apply one version on top of the other.
+
+With the xdelta3 command line (use the file name of the version you picked):
 
 ```
 xdelta3 -d -B 67108864 -s "original.iso" DDR_X2_Professional_Edition_Original_Songs.xdelta "DDR X2 Professional Edition.iso"
 ```
 
-The patch only works on this exact dump:
+The patches only work on this exact dump:
 
 | File | Size | MD5 |
 |---|---|---|
 | Original ISO (USA) | 1,267,892,224 bytes | `c0c83b2bfb0b3ec4dd69704166a8b524` |
-| Patched ISO | 1,349,464,064 bytes | `aa4784e5432d476f88fc5db461fba468` |
+| Patched ISO, Original Songs | 1,349,464,064 bytes | `aa4784e5432d476f88fc5db461fba468` |
+| Patched ISO, Full | 1,569,726,464 bytes | `ed9657327dd4da0266bbb57a4fd38c11` |
 
-Patch file SHA-256: `af30450a64f85da5c3067147b0848627ab763d14116a993cc005b7fb1e758199`
+Patch files, SHA-256:
 
-## What's new
+* Original Songs: `af30450a64f85da5c3067147b0848627ab763d14116a993cc005b7fb1e758199`
+* Full: `55f3fa60b7730ead98cbbf15068b38a1a21342d0df5888739279ca957ad7e48c`
+
+## What's new in both versions
 
 * **Two new judgments:** FLAWLESS and WICKED, in every mode
 * **New grades:** from F all the way up to SSS, plus FAILED
 * **New scoring and Full Combo types.** GOOD no longer breaks your combo
-* **Two new boss songs:** PARANOiA Revolution and Mcroll'd, for a total of 62 songs
-* **New charts** for nine of the original songs
-* **Recolored difficulty meter:** yellow up to 10, orange from 11 to 20
-* **Color-coded song wheel:** licensed (yellow), regular (white), semi-boss (orange) and boss (red)
-* **Songs unlock by group,** with Mcroll'd as the last one
-* **Extra Stage** now includes Mcroll'd
-* **Revised Dice Master missions,** ending in a FINAL CHALLENGE made of boss and semi-boss songs
+* **New charts** for some of the original songs
+* **Recolored difficulty meter:** yellow up to 10, orange up to 20, red from 21 (Full version only)
+* **Color-coded song wheel:** licensed (yellow), regular (white), semi-boss (orange) and boss (red). The Full version also has Super Boss songs
+* **Songs unlock by group,** from regular to boss
+* **Reworked Extra Stage**
+* **Revised Dice Master missions,** ending in a much harder FINAL CHALLENGE
 
 ## Judgments
 
@@ -86,6 +96,10 @@ The maximum score is 1,000,000, split evenly across all steps and freezes.
 | E | 300,000 |
 | F | Below 300,000 |
 | FAILED | Song failed |
+
+# Original Songs version
+
+The sections below are about the Original Songs version. For the other one, see [FULL_VERSION.md](FULL_VERSION.md).
 
 ## New songs
 
@@ -131,7 +145,7 @@ The last Dice Master mission is a run of seven songs on Challenge, in this order
 
 ## Notes
 
-* Tested on PCSX2 (PC). Not tested on a real PS2 yet.
-* "Do You Know (The Ping Pong Song)" plays without its background video.
-* Some charts come from the StepMania community. Thanks to all the original charters.
+* Full version: tested on PCSX2 (PC) and ARMSX2 (Android). Original Songs version: tested on PCSX2 only. Neither was tested on a real PS2 yet.
+* In the Original Songs version, "Do You Know (The Ping Pong Song)" plays without its background video.
+* Some charts come from the StepMania community and Guitar Hero. Thanks to all the original charters.
 * This is a free fan project, not affiliated with Konami or Sony.
